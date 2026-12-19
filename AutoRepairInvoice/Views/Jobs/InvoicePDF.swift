@@ -4,6 +4,15 @@ import PencilKit
 
 /// Renders an estimate or invoice as a US Letter PDF.
 enum InvoicePDF {
+    nonisolated static func font(_ s: CGFloat, _ w: UIFont.Weight = .regular) -> UIFont { .systemFont(ofSize: s, weight: w) }
+    nonisolated static func mono(_ s: CGFloat, _ w: UIFont.Weight = .regular) -> UIFont { .monospacedDigitSystemFont(ofSize: s, weight: w) }
+    nonisolated static func draw(_ s: String, _ x: CGFloat, _ y: CGFloat, _ f: UIFont, _ c: UIColor = .black, w: CGFloat = 300, align: NSTextAlignment = .left) -> CGFloat {
+        let p = NSMutableParagraphStyle(); p.alignment = align
+        let a: [NSAttributedString.Key: Any] = [.font: f, .foregroundColor: c, .paragraphStyle: p]
+        let h = (s as NSString).boundingRect(with: CGSize(width: w, height: 1000), options: .usesLineFragmentOrigin, attributes: a, context: nil).height
+        (s as NSString).draw(with: CGRect(x: x, y: y, width: w, height: h), options: .usesLineFragmentOrigin, attributes: a, context: nil)
+        return ceil(h)
+    }
     @MainActor
     static func make(_ job: Job, store: ShopStore) -> URL? {
         let page = CGRect(x: 0, y: 0, width: 612, height: 792)
@@ -15,15 +24,6 @@ enum InvoicePDF {
         let r = UIGraphicsPDFRenderer(bounds: page)
         let red = UIColor(red: 0.878, green: 0.196, blue: 0.176, alpha: 1)
         let grey = UIColor(white: 0.42, alpha: 1)
-        func font(_ s: CGFloat, _ w: UIFont.Weight = .regular) -> UIFont { .systemFont(ofSize: s, weight: w) }
-        func mono(_ s: CGFloat, _ w: UIFont.Weight = .regular) -> UIFont { .monospacedDigitSystemFont(ofSize: s, weight: w) }
-        func draw(_ s: String, _ x: CGFloat, _ y: CGFloat, _ f: UIFont, _ c: UIColor = .black, w: CGFloat = 300, align: NSTextAlignment = .left) -> CGFloat {
-            let p = NSMutableParagraphStyle(); p.alignment = align
-            let a: [NSAttributedString.Key: Any] = [.font: f, .foregroundColor: c, .paragraphStyle: p]
-            let h = (s as NSString).boundingRect(with: CGSize(width: w, height: 1000), options: .usesLineFragmentOrigin, attributes: a, context: nil).height
-            (s as NSString).draw(with: CGRect(x: x, y: y, width: w, height: h), options: .usesLineFragmentOrigin, attributes: a, context: nil)
-            return ceil(h)
-        }
         do {
             try r.writePDF(to: url) { ctx in
                 ctx.beginPage()
