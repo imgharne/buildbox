@@ -1,0 +1,518 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AutoRepairInvoice.xcodeproj -scheme AutoRepairInvoice -sdk iphonesimulator -configuration Debug -destination "generic/platform=iOS Simulator" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.2
+
+Resolve Package Graph
+
+Fetching from https://github.com/RevenueCat/purchases-ios-spm.git
+
+Creating working copy of package ‘purchases-ios-spm’
+
+Checking out 5.114.0 of package ‘purchases-ios-spm’
+
+
+Resolved source packages:
+  RevenueCat: https://github.com/RevenueCat/purchases-ios-spm.git @ 5.114.0
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (4 targets)
+    Target 'AutoRepairInvoice' in project 'AutoRepairInvoice'
+        ➜ Explicit dependency on target 'RevenueCat' in project 'RevenueCat'
+    Target 'RevenueCat' in project 'RevenueCat'
+        ➜ Explicit dependency on target 'RevenueCat' in project 'RevenueCat'
+        ➜ Explicit dependency on target 'RevenueCat_RevenueCat' in project 'RevenueCat'
+    Target 'RevenueCat' in project 'RevenueCat'
+        ➜ Explicit dependency on target 'RevenueCat_RevenueCat' in project 'RevenueCat'
+    Target 'RevenueCat_RevenueCat' in project 'RevenueCat' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/buildbox/buildbox/AutoRepairInvoice/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ReadFileContents /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/share/docc/features.json
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 64c0ae8492ba600a0a61e953a787abb2
+Build description path: /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/XCBuildData/64c0ae8492ba600a0a61e953a787abb2.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk /Users/runner/work/buildbox/buildbox/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -o /Users/runner/work/buildbox/buildbox/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Products
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Products
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice-907f88d3a755d08431a0e6c73bd1a03d-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice-907f88d3a755d08431a0e6c73bd1a03d-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/PackageFrameworks
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-create-build-directory /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/PackageFrameworks
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/empty-RevenueCat_RevenueCat.plist (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/empty-RevenueCat_RevenueCat.plist
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/RevenueCat_RevenueCat.DependencyStaticMetadataFileList (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/RevenueCat_RevenueCat.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/RevenueCat_RevenueCat.DependencyMetadataFileList (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/RevenueCat_RevenueCat.DependencyMetadataFileList
+
+MkDir /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    /bin/mkdir -p /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.modulemap (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.modulemap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat_const_extract_protocols.json (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.DependencyStaticMetadataFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.DependencyMetadataFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.SwiftFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.SwiftConstValuesFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.LinkFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat-OutputFileMap.json (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat_const_extract_protocols.json (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.SwiftFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.SwiftConstValuesFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.LinkFileList (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat-OutputFileMap.json (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources/resource_bundle_accessor.swift (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources/resource_bundle_accessor.swift
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice.SwiftFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice_const_extract_protocols.json (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice.SwiftConstValuesFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice.LinkFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice-OutputFileMap.json (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/x86_64/AutoRepairInvoice-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice_const_extract_protocols.json (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice.SwiftFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice.SwiftConstValuesFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice-OutputFileMap.json (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice.LinkFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/Objects-normal/arm64/AutoRepairInvoice.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice.hmap (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice.hmap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice.DependencyStaticMetadataFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice.DependencyMetadataFileList (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-project-headers.hmap (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-own-target-headers.hmap (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-generated-files.hmap (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-all-target-headers.hmap (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-all-non-framework-target-headers.hmap (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibPath-normal-x86_64.txt (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibPath-normal-arm64.txt (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibInstallName-normal-x86_64.txt (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibInstallName-normal-arm64.txt (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    write-file /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/AutoRepairInvoice.build/Debug-iphonesimulator/AutoRepairInvoice.build/AutoRepairInvoice-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/AutoRepairInvoice.app (in target 'AutoRepairInvoice' from project 'AutoRepairInvoice')
+    cd /Users/runner/work/buildbox/buildbox
+    /bin/mkdir -p /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/AutoRepairInvoice.app
+
+Copy /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/RevenueCat.modulemap /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.modulemap (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/RevenueCat.modulemap /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator
+
+ProcessInfoPlistFile /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle/Info.plist /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/empty-RevenueCat_RevenueCat.plist (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    builtin-infoPlistUtility /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat_RevenueCat.build/empty-RevenueCat_RevenueCat.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle/Info.plist
+
+CpResource /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle/checkpoints /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm/Sources/Resources/checkpoints (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm/Sources/Resources/checkpoints /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle
+
+CpResource /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle/PrivacyInfo.xcprivacy /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm/Sources/PrivacyInfo.xcprivacy (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm/Sources/PrivacyInfo.xcprivacy /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle
+
+RegisterExecutionPolicyException /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    builtin-RegisterExecutionPolicyException /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle
+
+Touch /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle (in target 'RevenueCat_RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/build/SourcePackages/checkouts/purchases-ios-spm
+    /usr/bin/touch -c /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/RevenueCat_RevenueCat.bundle
+
+SwiftDriver RevenueCat normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name RevenueCat -Onone -enforce-exclusivity\=checked @/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios13.0-simulator -g -module-cache-path /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/buildbox/buildbox/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/buildbox/buildbox/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Session.modulevalidation -package-name purchases_ios_spm -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat_const_extract_protocols.json -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/x86_64/RevenueCat-Swift.h -working-directory /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver RevenueCat normal arm64 com.apple.xcode.tools.swift.compiler (in target 'RevenueCat' from project 'RevenueCat')
+    cd /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name RevenueCat -Onone -enforce-exclusivity\=checked @/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios13.0-simulator -g -module-cache-path /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/buildbox/buildbox/build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/Developer/Library/Frameworks -emit-localized-strings -emit-localized-strings-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/buildbox/buildbox/build/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Session.modulevalidation -package-name purchases_ios_spm -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat_const_extract_protocols.json -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/buildbox/buildbox/build/Build/Intermediates.noindex/RevenueCat.build/Debug-iphonesimulator/RevenueCat.build/Objects-normal/arm64/RevenueCat-Swift.h -working-directory /Users/runner/work/buildbox/buildbox/AutoRepairInvoice.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_SwiftConcurrencyShims-ERSX4C2H7GGGG5YAJNWVTICTB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ptrcheck-1QDQJKYRJ8ES5EGKENOK6M50K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/SwiftShims-F42E521JHZSHK10TLL3204SLF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stddef-1LZSY4UIUENNCHS2HEDSH7RLE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdarg-CP4H8LK6SP76ZII52LJWC73CZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/DeveloperToolsSupport-B2ZON3KJG0UO1X5N6B5EGMYTI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdbool-E3297LSMO5AXD32NODKMUPVTI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdarg-AWROZTTVALXCQ6ML4XA6VWMBL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ptrauth-A2TORQD8UAPXKABM1W838YUQT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_StoreKit_SwiftUI-DBQI50XI9A9HMKHM4LG1D3HKI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_SwiftConcurrencyShims-TJRXWD7XCU8QS1M8JHKGGNG0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ptrcheck-EP5D93CNT4K23RD3XD36TAB7T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_AvailabilityInternal-8ZQ6C3EFHOL6UWPAXV0IS7SNO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/DeveloperToolsSupport-9ZV88ZBRMSCTJCXHW7PKN7GNU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stddef-4R9NWUZKD64HKX4O1BLDPV0R1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdbool-EMV9P8D8E4AOZ9CZ3F78L7EZN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_float-7DW7EABWOZ9KQ9P9DLQHJDJZU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_AvailabilityInternal-AJ4XR5UXZS4DOM3CUUFBV5OUP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_DarwinFoundation1-580TX3Y58KSA7WCS7ZFFHSD8C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_float-1HBHH2LSJGB0K4S8WE5KXX115.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_StoreKit_SwiftUI-6L601UUWJCUN671S061J6DBGL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_DarwinFoundation1-GI4EYXCENL1Q7QFFSKLLYRFL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ptrauth-DFFQQ46UI4MI8XFAPNZOOJ31F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/SQLite3-DAUEVHH0ZQDDQQRVYUQOB21RU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ExtensionFoundation-9AFPQIBT7IZZFSYO4OZILID4M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_DarwinFoundation2-6PJ3TYVPY4OTHBB3Z59BVKKK2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_DarwinFoundation2-DAEZ9EBYWX4XC0WIPK5YNEPDK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/SQLite3-AW8QIUC0XZIF9VXLNI9TF5EUV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ExtensionFoundation-9SM2C3B4F56EEMLO5I9GPCM4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_limits-4ESVJJV8Z7439DY9ZLGIU72EM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/sys_types-DQ0XRDQWZLE4MPWGVE6T0AKNP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/sys_types-3G3OYZEW3G1WRSZ12CO4MVDSH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdint-D9CH0S8CG748Z0WJTCUC37Z1L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdint-E2C9GZZKBBMY8HMO1AIWOFV3F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_tgmath-CTYVO4Z7DF30PMHT1D406PZ3C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_tgmath-9X4UVWUNX2364P16PYRQACB9A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_intrinsics-71UWK13SXJ29SNA956GJL7DSZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdatomic-47HOSCK473ABYZKIYU3RBC13N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_DarwinFoundation3-EYY50C2FVSA03MBV9T8CSLLA6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_limits-4W2HP3QMLJHRZOEXQHGCR3JV5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_stdatomic-2YP75SWNC91VW1UIISMOI4U77.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/zlib-AC1MKPQECZS4707UHBG8G1U4J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CommonCrypto-3BZ427EPV9IJQVSF7J9SDFMQ3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_intrinsics-EV0VP41ZAWUKL0VY0MX36FFLI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_inttypes-F1F0OB0F5ZT7SMCL531SM4WNM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_DarwinFoundation3-6BM7B3NI4RZEKPLJ8U1JH7KVD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Darwin-DAJ8JYK2OBUKYZ9O642F9PKX7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/zlib-2NQSOWCRHD08UST3E800F2LC7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/simd-3EQL7VYAGGWAV7DL47KPIUQO2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CommonCrypto-A8UZ91SNMK6W0O7V0OI7V27G4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/simd-ATX2HKLO3DE6H0G5CERQVXQ2R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/MachO-3YUJ62C2MHH25BY6OAI7TCTG8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Compression-2VPRODV2EVTP12QZ5MZ81H5S6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/_Builtin_inttypes-1ZD1ZD4PZDZQ69V2C56D5FU8W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ObjectiveC-MF1U4LFQAZDHYUZRDXF88EAM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Darwin-1I1H41CGMXGGK81OGSIN9KXPF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/os_object-42JHYRAV0MXOSJSIHL8BGT4HM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Spatial-DYRSJJ17KMXGOLGI3GAFVX3D7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/os_workgroup-BFLI5NCZ0CXKDOWYMHWDFMNOE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Spatial-7AW174E3C2JH06BCD4UKJ64AY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Dispatch-CBJ1I8HYJ62BGUJ0EWQB96PDH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/MachO-34MAA989WBOD3FAQK3SRRAQ2C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ObjectiveC-A0U7BH4TB9T7D3AH4B8Q7AV7H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/XPC-55HIMUWE97C8GT4NKL9ORDN93.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreFoundation-29NYGE3EDYIKEQ1ACP7H6SH5G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/os_object-7DRH2X864BRV7KJITW8R0KVJV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Compression-989O5HUPTX5NZNJEC7Q45BZ2O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/dnssd-DEJPQZRUPYUK4L0SSTLDZKXDE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreGraphics-B2ZUOFMHD1K60QU402F08E82Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/os_workgroup-3V5J90W0L7SHTL6OHT9MFPJXO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Security-1561UOM1RDWUOYAH6EEU9H7BZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CFNetwork-5TCKOK43RCBE65XBG02QPJS2E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Dispatch-BXXZOPBSTDAK2D3SASOK20JD3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ImageIO-4MU16FQYYPZP93IOSRGPZ6ZPZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreText-5AMXQ8N8GYJKBSFV9BLQ31Q8L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Foundation-EQKV1EMBGNYXGWKR3D5JZOZY2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/XPC-5S6XOKN73ZJTPM0WMDGOXEO4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/dnssd-AVZ1TNRX1947NUPGAMX3GKHRT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreFoundation-8QBMO7BIOSJ6QVFR3Q5A2535I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/os-BNGD9DTLHU6U4RX94ZTZZNHO0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/os-9CLEO379P0IGZ4Q1TBNXQ4MBE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/SwiftShims-EIZWG7GTH178O52ZRZLIHM4P2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CFNetwork-6QB0TFKCI5BOO9KCRY6VK9SXT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreGraphics-1HHOA97Y4Y8BIW1TV5WUCYCXA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Security-CQ3XZ8TR6GK6FRB2NI63DVZJ6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/ImageIO-ER23BC4QCHBZE9D50H5WBEKWH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreText-EZ9G9X51Z4Q8PK9NIA7BU8ISU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Network-4ME0854S8X0IJHNEKR5XSD045.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/BackgroundAssets-IEY1HJHCOPCIKMD49Q4A49B0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/FileProvider-28QF3VSK6LT344R9VFAYF3O2W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/OpenGLES-1AG0T9B8A5WF38U8KDBM0TTQ8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/AdServices-86M37BZ256J7Q7YATNTTIWS3J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/IOSurface-AI0ASA56ZVOLF4MEPQ7XSW8XW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Foundation-D3RH9MHAT06NRQ15RNDCXOFD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/UniformTypeIdentifiers-8QNL9GQ8H0NU591GTWCFLS71N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/OSLog-CI73PWQU0NKFE5C4JJCBIZGH5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Metal-A985SIME8JWWU4FLJNPDZEYH6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreData-2J8G5VW9TFQJO9ONM9KKM564S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Accessibility-DN1F6E4LWD5TUK0E302UU6VNI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/LocalAuthentication-QA3XXIAIAYZ80US3E3DTWCN5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreVideo-1XGH0M1PSOEB8471L74FGM5Q5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreTransferable-4SE090DOTJLBMZK1Y80AVTE1D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/UserNotifications-8Y09IJD0W09VEJTAUB9XZXPGZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/QuartzCore-1MIIBOJSKAQNX2HJACRZOTFIP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreImage-ASJC0DNW1ESYNNMD0X6J6UQOZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/UIUtilities-8XW4GDZZY2YHJ4TBGYXG43NNH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreTransferable-CHANP7ZNXPPER6KU8SSU657AW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/UniformTypeIdentifiers-B288UW5540Z02GU70ECLITNCA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/OpenGLES-C4G9M2VA6D3YI1Y55VLWMHLCU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/IOSurface-6WE3TBK4838ABAT71QLUIZ25F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/UserNotifications-CF70P96JZASG6604OO9NT3LXG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/DataDetection-7BMAQQHCW544T4B72YZQYO6L6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/CoreData-27082O7TR85BIUAO1UGHSDRZA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/buildbox/buildbox/build/ModuleCache.noindex/Metal-4IOGN1X8RDY5I9FL17A99G4EA.pcm
