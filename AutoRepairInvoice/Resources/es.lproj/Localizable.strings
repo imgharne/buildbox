@@ -266,3 +266,9 @@
 "Your shop" = "Tu taller";
 "Your subscription starts. Cancel anytime before." = "Empieza tu suscripción. Cancela cuando quieras antes.";
 "h" = "h";
+
+"Subscribe for %@" = "Suscribirse por %@";
+"%@ billed every %@, renews automatically." = "%@ cobrado cada %@, se renueva automáticamente.";
+"Starts after the %@." = "Empieza después de la %@.";
+"6 months" = "6 meses";
+"3 months" = "3 meses";

@@ -266,3 +266,9 @@
 "Your shop" = "Сіздің шеберхана";
 "Your subscription starts. Cancel anytime before." = "Жазылым басталады. Оған дейін кез келген уақытта бас тартыңыз.";
 "h" = "сағ";
+
+"Subscribe for %@" = "%@ жазылу";
+"%@ billed every %@, renews automatically." = "%@ әр %@ сайын алынады, автоматты түрде жаңарады.";
+"Starts after the %@." = "%@ кейін басталады.";
+"6 months" = "6 ай";
+"3 months" = "3 ай";

@@ -266,3 +266,9 @@
 "Your shop" = "Deine Werkstatt";
 "Your subscription starts. Cancel anytime before." = "Dein Abo beginnt. Vorher jederzeit kündbar.";
 "h" = "Std.";
+
+"Subscribe for %@" = "Abonnieren für %@";
+"%@ billed every %@, renews automatically." = "%@ pro %@, verlängert sich automatisch.";
+"Starts after the %@." = "Beginnt nach dem %@.";
+"6 months" = "6 Monate";
+"3 months" = "3 Monate";

@@ -51,14 +51,15 @@ struct PaywallView: View {
                         }
                     }
 
-                    if (selected ?? purchases.packages.first)?.trialText != nil { TrialTimeline() }
-
                     ThemedButton(title: selectedCTA) {
                         guard let p = selected ?? purchases.packages.first else { return }
                         Task { if await purchases.purchase(p), closable || context == .onboarding { dismiss() } }
                     }
                     .disabled(purchases.packages.isEmpty || purchases.isLoading)
                     .opacity(purchases.packages.isEmpty ? 0.5 : 1)
+                    if let p = selected ?? purchases.packages.first {
+                        Text(billingLine(p)).font(.footnote).foregroundStyle(Theme.ink.opacity(0.6)).multilineTextAlignment(.center)
+                    }
 
                     Text("Cancel anytime in Settings. Subscription renews automatically unless cancelled at least 24 hours before the end of the period.")
                         .font(.caption2).foregroundStyle(Theme.ink.opacity(0.55)).multilineTextAlignment(.center)
@@ -91,7 +92,13 @@ struct PaywallView: View {
     }
 
     private var selectedCTA: LocalizedStringKey {
-        (selected ?? purchases.packages.first)?.trialText != nil ? "Start my free trial" : "Continue"
+        guard let p = selected ?? purchases.packages.first else { return "Continue" }
+        return LocalizedStringKey(String(format: L("Subscribe for %@"), p.localizedPriceString + " / " + p.periodUnitText))
+    }
+    private func billingLine(_ p: Package) -> String {
+        let billed = String(format: L("%@ billed every %@, renews automatically."), p.localizedPriceString, p.periodUnitText)
+        if let t = p.trialText { return billed + " " + String(format: L("Starts after the %@."), t.lowercased()) }
+        return billed
     }
 }
 
@@ -105,19 +112,19 @@ private struct PlanRow: View {
                 Image(systemName: isSelected ? "checkmark.circle.fill" : "circle").font(.title3).foregroundStyle(isSelected ? Theme.primary : Theme.ink.opacity(0.35))
                 VStack(alignment: .leading, spacing: 3) {
                     HStack(spacing: 6) {
-                        Text(package.periodLabel).font(.headline).foregroundStyle(Theme.ink)
+                        Text(package.periodLabel).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.ink)
                         if package.packageType == .annual {
                             Text("BEST VALUE").font(.caption2.bold()).padding(.horizontal, 6).padding(.vertical, 2)
                                 .background(Theme.primary).foregroundStyle(Theme.onPrimary).clipShape(Capsule())
                         }
                     }
-                    if let t = package.trialText { Text(t).font(.caption.weight(.semibold)).foregroundStyle(Theme.primary) }
+                    if let t = package.trialText { Text(t).font(.caption2).foregroundStyle(Theme.ink.opacity(0.55)) }
                 }
                 Spacer()
                 VStack(alignment: .trailing, spacing: 2) {
-                    Text(package.localizedPriceString).font(.headline).foregroundStyle(Theme.ink)
+                    Text(package.localizedPriceString).font(.title2.weight(.heavy)).foregroundStyle(Theme.ink)
                     if package.packageType == .annual, let wk = package.storeProduct.localizedPricePerWeek {
-                        Text(String(format: L("%@ / week"), wk)).font(.caption).foregroundStyle(Theme.ink.opacity(0.6))
+                        Text(String(format: L("%@ / week"), wk)).font(.caption2).foregroundStyle(Theme.ink.opacity(0.5))
                     }
                 }
             }
@@ -147,6 +154,19 @@ private struct TrialTimeline: View {
                 Text(LocalizedStringKey(t)).font(.subheadline.bold()).foregroundStyle(Theme.ink)
                 Text(LocalizedStringKey(s)).font(.caption).foregroundStyle(Theme.ink.opacity(0.65))
             }
+        }
+    }
+}
+
+extension Package {
+    var periodUnitText: String {
+        switch packageType {
+        case .weekly: return L("week")
+        case .monthly: return L("month")
+        case .annual: return L("year")
+        case .sixMonth: return L("6 months")
+        case .threeMonth: return L("3 months")
+        default: return periodLabel.lowercased()
         }
     }
 }

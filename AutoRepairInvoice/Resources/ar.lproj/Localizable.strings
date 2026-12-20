@@ -266,3 +266,9 @@
 "Your shop" = "ورشتك";
 "Your subscription starts. Cancel anytime before." = "يبدأ اشتراكك. يمكنك الإلغاء في أي وقت قبل ذلك.";
 "h" = "س";
+
+"Subscribe for %@" = "اشترك مقابل %@";
+"%@ billed every %@, renews automatically." = "يُحصّل %@ كل %@ ويتجدد تلقائيًا.";
+"Starts after the %@." = "يبدأ بعد %@.";
+"6 months" = "6 أشهر";
+"3 months" = "3 أشهر";

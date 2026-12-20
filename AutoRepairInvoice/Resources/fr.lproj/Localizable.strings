@@ -266,3 +266,9 @@
 "Your shop" = "Votre garage";
 "Your subscription starts. Cancel anytime before." = "Ton abonnement commence. Annule quand tu veux avant.";
 "h" = "h";
+
+"Subscribe for %@" = "S'abonner pour %@";
+"%@ billed every %@, renews automatically." = "%@ facturé chaque %@, renouvelé automatiquement.";
+"Starts after the %@." = "Commence après l'%@.";
+"6 months" = "6 mois";
+"3 months" = "3 mois";

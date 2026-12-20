@@ -266,3 +266,9 @@
 "Your shop" = "你的店铺";
 "Your subscription starts. Cancel anytime before." = "订阅开始。在此之前可随时取消。";
 "h" = "小时";
+
+"Subscribe for %@" = "订阅：%@";
+"%@ billed every %@, renews automatically." = "每%2$@ 收取 %1$@，自动续订。";
+"Starts after the %@." = "在%@后开始。";
+"6 months" = "6 个月";
+"3 months" = "3 个月";

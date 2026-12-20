@@ -266,3 +266,9 @@
 "Your shop" = "Ваш сервис";
 "Your subscription starts. Cancel anytime before." = "Начинается подписка. Отмените в любой момент до этого.";
 "h" = "ч";
+
+"Subscribe for %@" = "Подписаться за %@";
+"%@ billed every %@, renews automatically." = "%@ списывается каждый(ую) %@, продлевается автоматически.";
+"Starts after the %@." = "Начинается после: %@.";
+"6 months" = "6 месяцев";
+"3 months" = "3 месяца";
