@@ -55,7 +55,7 @@ final class PurchaseManager: ObservableObject {
         if let info = try? await Purchases.shared.customerInfo() { apply(info) }
     }
 
-    func loadOfferings() async {
+    func loadOfferings(userInitiated: Bool = false) async {
         guard configured else { return }
         isLoading = true
         defer { isLoading = false }
@@ -66,7 +66,7 @@ final class PurchaseManager: ObservableObject {
             let order: [PackageType] = [.annual, .monthly, .weekly]
             packages = pkgs.sorted { (order.firstIndex(of: $0.packageType) ?? 9) < (order.firstIndex(of: $1.packageType) ?? 9) }
         } catch {
-            errorMessage = error.localizedDescription
+            if userInitiated { errorMessage = error.localizedDescription }
         }
     }
 

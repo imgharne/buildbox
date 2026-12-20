@@ -43,7 +43,7 @@ struct PaywallView: View {
                             if purchases.isLoading { ProgressView() }
                             Text(PurchaseManager.hasValidKey ? "Loading plans…" : "Plans unavailable – RevenueCat key not set.")
                                 .font(.footnote).foregroundStyle(Theme.ink.opacity(0.6))
-                            Button("Try again") { Task { await purchases.loadOfferings() } }.font(.footnote)
+                            Button("Try again") { Task { await purchases.loadOfferings(userInitiated: true) } }.font(.footnote)
                         }.padding()
                     } else {
                         ForEach(purchases.packages, id: \.identifier) { pkg in
