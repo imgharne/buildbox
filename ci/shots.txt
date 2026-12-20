@@ -1,0 +1,7 @@
+-tab 0
+-tab 0 -quiz -answered
+-tab 1
+-showPaywall
+-onboarding -step 0
+-onboarding -step 1
+-onboarding -step 2

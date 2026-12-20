@@ -1,0 +1,52 @@
+name: iOS build & launch check
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select newest Xcode
+        run: |
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          echo "Using $XC"; sudo xcode-select -s "$XC"; xcodebuild -version
+
+      - name: Build for iOS Simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project NCLEXQuizApp.xcodeproj -scheme NCLEXQuizApp \
+            -sdk iphonesimulator -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log | \
+            grep -E "error:|warning: .*(deprecated|unused)|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log
+
+      - name: Launch on simulator and capture screens + logs
+        run: ci/launch_check.sh NCLEXQuizApp com.byMGH.NCLEXQuizApp
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-results
+          path: |
+            build.log
+            ci-out/
+
+      - name: Publish results to ci-results branch
+        if: always()
+        run: |
+          set +e
+          RES=$(mktemp -d); cp -R ci-out "$RES/" 2>/dev/null; cp build.log "$RES/" 2>/dev/null
+          tail -c 200000 build.log > "$RES/build_tail.log" 2>/dev/null; rm -f "$RES/build.log"
+          cd "$RES"; git init -q -b ci-results; git add -A
+          git -c user.name=ci -c user.email=ci@local commit -qm "CI results ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-results:ci-results-${GITHUB_REF_NAME}
