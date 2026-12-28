@@ -46,7 +46,7 @@ struct MainTabView: View {
         TabView(selection: $tab) {
             Group {
                 if ProcessInfo.processInfo.arguments.contains("-pdfPreview") { PDFPreviewScreen() } else { JobsView() }
-            }.tabItem { Label("Jobs", systemImage: "wrench.and.screwdriver.fill") }.tag(0)
+            }.tabItem { Label("Jobs", systemImage: "drop.fill") }.tag(0)
             CustomersView().tabItem { Label("Customers", systemImage: "person.2.fill") }.tag(1)
             SettingsView().tabItem { Label("Settings", systemImage: "gearshape.fill") }.tag(2)
         }
