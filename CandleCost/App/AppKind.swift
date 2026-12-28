@@ -2,7 +2,7 @@ import SwiftUI
 
 enum AppConfig {
     static let displayName = "Candle Cost"
-    static let revenueCatAPIKey = "appl_REPLACE_ME"
+    static let revenueCatAPIKey = "appl_TgkFuiKCXxCqlcvHwWSoKRWMqks"
     static let entitlementID = "premium"
     static let privacyURL = URL(string: "https://www.bymgh.com/privacy")!
     static let termsURL   = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
