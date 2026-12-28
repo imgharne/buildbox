@@ -20,7 +20,7 @@ struct Vehicle: Identifiable, Codable, Hashable {
     var vin = ""
     var plate = ""
     var color = ""
-    var title: String { [year, make, model].filter { !$0.isEmpty }.joined(separator: " ").ifEmpty(L("Property")) }
+    var title: String { [make, model].filter { !$0.isEmpty }.joined(separator: " · ").ifEmpty(L("Property")) }
 }
 
 enum LineKind: String, Codable, CaseIterable, Identifiable {

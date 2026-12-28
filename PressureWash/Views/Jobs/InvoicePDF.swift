@@ -52,7 +52,7 @@ enum InvoicePDF {
                     _ = draw(c.name, 52, y + 22, font(11, .semibold), w: 240)
                     _ = draw([c.phone, c.email, c.address].filter { !$0.isEmpty }.joined(separator: "\n"), 52, y + 38, font(9), grey, w: 240)
                 }
-                _ = draw(L("VEHICLE"), 322, y + 8, font(8, .bold), grey)
+                _ = draw(L("PROPERTY"), 322, y + 8, font(8, .bold), grey)
                 if let v = store.vehicle(job.vehicleID) {
                     _ = draw(v.title, 322, y + 22, font(11, .semibold), w: 240)
                     var lines: [String] = []
