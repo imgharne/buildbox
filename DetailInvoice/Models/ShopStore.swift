@@ -260,8 +260,8 @@ final class ShopStore: ObservableObject {
             let g = CGGradient(colorsSpace: nil, colors: [UIColor(red: 0.55, green: 0.05, blue: 0.08, alpha: 1).cgColor, UIColor(red: 0.85, green: 0.12, blue: 0.15, alpha: 1).cgColor, UIColor(red: 0.35, green: 0.02, blue: 0.05, alpha: 1).cgColor] as CFArray, locations: [0, 0.5, 1])!
             c.cgContext.drawLinearGradient(g, start: .zero, end: CGPoint(x: 600, y: 450), options: [])
             if dirty {
-                UIColor(white: 0.75, alpha: 0.45).setFill(); UIRectFill(CGRect(x: 0, y: 0, width: 600, height: 450))
-                for i in 0..<220 { let x = CGFloat((i * 137) % 600), y = CGFloat((i * 89) % 450); UIColor(white: 0.4, alpha: 0.35).setFill(); UIBezierPath(ovalIn: CGRect(x: x, y: y, width: CGFloat(4 + i % 9), height: CGFloat(4 + i % 7))).fill() }
+                UIColor(red: 0.55, green: 0.5, blue: 0.42, alpha: 0.35).setFill(); UIRectFill(CGRect(x: 0, y: 0, width: 600, height: 450))
+                for i in 0..<220 { let x = CGFloat((i * 137) % 600), y = CGFloat((i * 89) % 450); UIColor(red: 0.35, green: 0.3, blue: 0.25, alpha: 0.45).setFill(); UIBezierPath(ovalIn: CGRect(x: x, y: y, width: CGFloat(4 + i % 9), height: CGFloat(4 + i % 7))).fill() }
             } else {
                 UIColor(white: 1, alpha: 0.55).setFill(); UIBezierPath(roundedRect: CGRect(x: 80, y: 60, width: 440, height: 40), cornerRadius: 20).fill()
                 UIColor(white: 1, alpha: 0.25).setFill(); UIBezierPath(roundedRect: CGRect(x: 140, y: 120, width: 300, height: 18), cornerRadius: 9).fill()
