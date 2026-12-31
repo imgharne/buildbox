@@ -358,3 +358,9 @@
 "Your first class is only 8 minutes. The coach shows every move 🌸" = "Ta première séance ne dure que 8 minutes. La coach montre chaque mouvement 🌸";
 "Day 2 is ready: a new session, a little stronger than yesterday 💪" = "Le jour 2 est prêt : une nouvelle séance, un peu plus forte qu'hier 💪";
 "Day 3: feel the difference in your core. Your session is waiting 🌷" = "Jour 3 : sens la différence dans ta sangle abdominale. Ta séance t'attend 🌷";
+
+/* v1.3 no trial */
+"Subscribe for %@ / %@" = "S'abonner pour %@ / %@";
+"No equipment needed · cancel anytime" = "Sans matériel · résiliable à tout moment";
+"Your subscription has ended" = "Ton abonnement a pris fin";
+"See plans" = "Voir les offres";

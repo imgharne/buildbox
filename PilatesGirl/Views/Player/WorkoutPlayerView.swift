@@ -4,7 +4,6 @@ import Combine
 struct WorkoutPlayerView: View {
     let request: PlayRequest
     @EnvironmentObject var store: UserStore
-    @EnvironmentObject var ads: AdManager
     @EnvironmentObject var purchases: PurchaseManager
     @Environment(\.dismiss) private var dismiss
 
@@ -63,8 +62,8 @@ struct WorkoutPlayerView: View {
                     .stroke(Theme.accentGradient, style: StrokeStyle(lineWidth: 12, lineCap: .round))
                     .rotationEffect(.degrees(-90)).frame(width: 280, height: 280)
                     .animation(.linear(duration: 1), value: remaining)
-                PoseFigure(motion: MotionLibrary.motion(for: shownMove(ex)), paused: paused,
-                           color: resting ? Theme.deepRose.opacity(0.75) : Theme.deepRose)
+                ExerciseDemoView(exercise: shownMove(ex), paused: paused,
+                                 color: resting ? Theme.deepRose.opacity(0.75) : Theme.deepRose)
                     .frame(width: 220, height: 220).clipShape(Circle())
             }
             .overlay(alignment: .topLeading) {

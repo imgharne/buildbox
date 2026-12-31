@@ -24,7 +24,6 @@ struct ProfileView: View {
                             .font(.headline).foregroundStyle(Theme.ink).card()
                     }
                     settings
-                    BannerAdView()
                 }
                 .padding()
             }

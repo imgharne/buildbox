@@ -13,7 +13,6 @@ struct ProgramsView: View {
                             .font(.footnote).foregroundStyle(.secondary)
                     }
                     section("Splits Journey", [ProgramCatalog.frontSplits, ProgramCatalog.middleSplits])
-                    BannerAdView()
                 }
                 .padding()
             }

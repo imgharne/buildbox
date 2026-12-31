@@ -358,3 +358,9 @@
 "Your first class is only 8 minutes. The coach shows every move 🌸" = "Алғашқы сабақ небәрі 8 минут. Жаттықтырушы әр қимылды көрсетеді 🌸";
 "Day 2 is ready: a new session, a little stronger than yesterday 💪" = "2-күн дайын: кешегіден сәл күштірек жаңа жаттығу 💪";
 "Day 3: feel the difference in your core. Your session is waiting 🌷" = "3-күн: орталық бұлшықеттеріңдегі айырмашылықты сез. Жаттығу күтіп тұр 🌷";
+
+/* v1.3 no trial */
+"Subscribe for %@ / %@" = "%@ / %@ үшін жазылу";
+"No equipment needed · cancel anytime" = "Құрал-жабдықсыз · кез келген уақытта бас тарту";
+"Your subscription has ended" = "Жазылымың аяқталды";
+"See plans" = "Жоспарларды көру";

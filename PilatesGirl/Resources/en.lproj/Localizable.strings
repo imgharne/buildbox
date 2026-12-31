@@ -358,3 +358,9 @@
 "Your first class is only 8 minutes. The coach shows every move 🌸" = "Your first class is only 8 minutes. The coach shows every move 🌸";
 "Day 2 is ready: a new session, a little stronger than yesterday 💪" = "Day 2 is ready: a new session, a little stronger than yesterday 💪";
 "Day 3: feel the difference in your core. Your session is waiting 🌷" = "Day 3: feel the difference in your core. Your session is waiting 🌷";
+
+/* v1.3 no trial */
+"Subscribe for %@ / %@" = "Subscribe for %@ / %@";
+"No equipment needed · cancel anytime" = "No equipment needed · cancel anytime";
+"Your subscription has ended" = "Your subscription has ended";
+"See plans" = "See plans";

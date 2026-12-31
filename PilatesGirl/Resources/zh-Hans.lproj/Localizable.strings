@@ -358,3 +358,9 @@
 "Your first class is only 8 minutes. The coach shows every move 🌸" = "第一节课只有 8 分钟，教练示范每个动作 🌸";
 "Day 2 is ready: a new session, a little stronger than yesterday 💪" = "第 2 天已就绪：新课程，比昨天更强一点 💪";
 "Day 3: feel the difference in your core. Your session is waiting 🌷" = "第 3 天：感受核心的变化。你的课程在等你 🌷";
+
+/* v1.3 no trial */
+"Subscribe for %@ / %@" = "订阅 %@ / %@";
+"No equipment needed · cancel anytime" = "无需器材 · 随时取消";
+"Your subscription has ended" = "你的订阅已结束";
+"See plans" = "查看方案";

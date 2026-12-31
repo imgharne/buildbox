@@ -358,3 +358,9 @@
 "Your first class is only 8 minutes. The coach shows every move 🌸" = "Первое занятие длится всего 8 минут. Тренер показывает каждое движение 🌸";
 "Day 2 is ready: a new session, a little stronger than yesterday 💪" = "День 2 готов: новая тренировка, чуть сильнее вчерашней 💪";
 "Day 3: feel the difference in your core. Your session is waiting 🌷" = "День 3: почувствуй разницу в мышцах кора. Тренировка ждёт 🌷";
+
+/* v1.3 no trial */
+"Subscribe for %@ / %@" = "Подписаться за %@ / %@";
+"No equipment needed · cancel anytime" = "Без инвентаря · отмена в любой момент";
+"Your subscription has ended" = "Твоя подписка закончилась";
+"See plans" = "Посмотреть тарифы";

@@ -13,7 +13,7 @@ enum NotificationManager {
     static func schedule(hour: Int) {
         let center = UNUserNotificationCenter.current()
         center.removeAllPendingNotificationRequests()
-        scheduleTrialNudges(center, hour: hour)
+        scheduleFirstDaysNudges(center, hour: hour)
         let messages = [
             L("Your body deserves 10 soft minutes today 🌸"),
             L("Matcha, mat, me-time? Today's Pilates is ready 🍵"),
@@ -38,8 +38,8 @@ enum NotificationManager {
                                          trigger: UNCalendarNotificationTrigger(dateMatching: wc, repeats: true)))
     }
 
-    /// First three days decide everything: one-off nudges for day 1 evening, day 2 and day 3.
-    private static func scheduleTrialNudges(_ center: UNUserNotificationCenter, hour: Int) {
+    /// First three days build the habit: one-off nudges for day 1 evening, day 2 and day 3.
+    private static func scheduleFirstDaysNudges(_ center: UNUserNotificationCenter, hour: Int) {
         let key = "pg.trialNudgesStart"
         let start = (UserDefaults.standard.object(forKey: key) as? Date) ?? Date()
         UserDefaults.standard.set(start, forKey: key)

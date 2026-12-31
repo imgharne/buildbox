@@ -3,7 +3,6 @@ import SwiftUI
 struct TodayView: View {
     @EnvironmentObject var store: UserStore
     @EnvironmentObject var purchases: PurchaseManager
-    @EnvironmentObject var ads: AdManager
     @State private var playing: PlayRequest?
     @State private var showPaywall = false
     @State private var showLimit = false
@@ -20,7 +19,6 @@ struct TodayView: View {
                     HabitChecklist()
                     BloatCheckCard { w in start(w) }
                     flowBuilderCard
-                    BannerAdView()
                 }
                 .padding()
             }
@@ -123,29 +121,14 @@ struct PlayRequest: Identifiable {
     var day: Int? = nil
 }
 
-/// Free tier daily limit: watch an ad for one more session, or go premium.
+/// Shown only if a subscription lapses mid-session (the app itself sits behind a hard paywall).
 struct DailyLimitSheet: View {
-    @EnvironmentObject var store: UserStore
-    @EnvironmentObject var ads: AdManager
-    @Environment(\.dismiss) private var dismiss
     let onPremium: () -> Void
-    @State private var failed = false
     var body: some View {
         VStack(spacing: 18) {
-            Image(systemName: "moon.stars.fill").font(.system(size: 50)).foregroundStyle(Theme.rose).padding(.top, 30)
-            Text("You did today's free workout 🌸").font(.title2.bold()).multilineTextAlignment(.center)
-            Text("Rest is part of the glow. Want one more session?").foregroundStyle(.secondary).multilineTextAlignment(.center)
-            PrimaryButton(title: "Go unlimited with Premium", icon: "crown.fill", action: onPremium)
-            Button {
-                ads.showRewarded { earned in
-                    if earned { store.unlockExtraSession(); dismiss() } else { failed = true }
-                }
-            } label: {
-                Label("Watch a short ad for 1 extra session", systemImage: "play.rectangle")
-                    .font(.subheadline.weight(.semibold))
-            }
-            .disabled(!ads.isRewardedReady)
-            if failed { Text("Ad not available right now, try again in a moment.").font(.caption).foregroundStyle(.secondary) }
+            Image(systemName: "crown.fill").font(.system(size: 50)).foregroundStyle(Theme.rose).padding(.top, 30)
+            Text("Your subscription has ended").font(.title2.bold()).multilineTextAlignment(.center)
+            PrimaryButton(title: "See plans", icon: "crown.fill", action: onPremium)
             Spacer()
         }
         .padding(24)
@@ -153,34 +136,10 @@ struct DailyLimitSheet: View {
     }
 }
 
-/// Premium content for free users: start a trial, or watch a rewarded ad to unlock it once.
 struct UnlockSheet: View {
-    @EnvironmentObject var ads: AdManager
-    @Environment(\.dismiss) private var dismiss
     let onPremium: () -> Void
     let onUnlocked: () -> Void
-    @State private var failed = false
-    var body: some View {
-        VStack(spacing: 16) {
-            Image(systemName: "crown.fill").font(.system(size: 46)).foregroundStyle(Theme.accentGradient).padding(.top, 28)
-            Text("This is a Premium session").font(.title2.bold()).multilineTextAlignment(.center)
-            Text("Unlock all programs, the daily AI session and no ads.").foregroundStyle(.secondary).multilineTextAlignment(.center)
-            PrimaryButton(title: "Start my free trial", icon: "sparkles", action: onPremium)
-            Button {
-                ads.showRewarded { earned in if earned { onUnlocked() } else { failed = true } }
-            } label: {
-                Label("Watch a short ad to unlock it once", systemImage: "play.rectangle.fill")
-                    .font(.subheadline.weight(.semibold)).frame(maxWidth: .infinity).padding(.vertical, 12)
-                    .background(Theme.blush.opacity(0.6)).clipShape(Capsule())
-            }
-            .buttonStyle(.plain)
-            .disabled(!ads.isRewardedReady)
-            if failed { Text("Ad not available right now, try again in a moment.").font(.caption).foregroundStyle(.secondary) }
-            Spacer()
-        }
-        .padding(24)
-        .presentationDetents([.medium])
-    }
+    var body: some View { DailyLimitSheet(onPremium: onPremium) }
 }
 
 extension View {

@@ -16,7 +16,6 @@ struct ProgressTabView: View {
                     statsRow
                     calorieBalance
                     weightCard
-                    BannerAdView()
                 }
                 .padding()
             }
@@ -110,7 +109,6 @@ struct ProgressTabView: View {
 
 struct AddWeightView: View {
     @EnvironmentObject var store: UserStore
-    @EnvironmentObject var ads: AdManager
     @Environment(\.dismiss) private var dismiss
     @State private var kg = 60.0
     @State private var waist = 72.0
@@ -124,7 +122,7 @@ struct AddWeightView: View {
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Save") { store.weights.append(WeightEntry(date: Date(), kg: kg, waistCm: waist)); dismiss()
-                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) { ads.trigger(.itemSaved) } }
+                        }
                 }
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() } }
             }

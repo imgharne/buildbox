@@ -103,7 +103,7 @@ struct OnboardingFlow: View {
                 .multilineTextAlignment(.center).foregroundStyle(.secondary)
             Spacer()
             PrimaryButton(title: "Take the 60-second quiz") { next() }.padding(.horizontal, 24)
-            Text("3-day free trial · no equipment needed").font(.footnote).foregroundStyle(.secondary).padding(.bottom)
+            Text("No equipment needed · cancel anytime").font(.footnote).foregroundStyle(.secondary).padding(.bottom)
         }
     }
 

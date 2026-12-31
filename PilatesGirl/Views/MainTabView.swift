@@ -1,7 +1,6 @@
 import SwiftUI
 
 struct MainTabView: View {
-    @EnvironmentObject var ads: AdManager
     @State private var tab = Self.initialTab
     var body: some View {
         TabView(selection: $tab) {
@@ -11,8 +10,6 @@ struct MainTabView: View {
             ProgressTabView().tabItem { Label("Progress", systemImage: "chart.line.uptrend.xyaxis") }.tag(3)
             ProfileView().tabItem { Label("Me", systemImage: "heart.circle") }.tag(4)
         }
-        .onChange(of: tab) { _, _ in ads.trigger(.navigation) }
-        .sheet(isPresented: $ads.showUpsell) { PaywallView() }
     }
 
     /// `-tab N` launch argument (used for screenshots).

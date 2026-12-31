@@ -26,7 +26,6 @@ struct ImagePicker: UIViewControllerRepresentable {
 
 struct MealLogView: View {
     @EnvironmentObject var store: UserStore
-    @EnvironmentObject var ads: AdManager
     @Environment(\.dismiss) private var dismiss
     @State private var showCamera = false
     @State private var image: UIImage?
@@ -78,7 +77,6 @@ struct MealLogView: View {
                                                      fileName: image.flatMap { store.saveImage($0) }))
                         image = nil; name = ""
                         dismiss()
-                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) { ads.trigger(.itemSaved) }
                     }
                 }
             }

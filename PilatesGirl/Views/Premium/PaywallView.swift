@@ -9,7 +9,6 @@ struct PaywallView: View {
 
     @Environment(\.dismiss) private var dismiss
     @EnvironmentObject var purchases: PurchaseManager
-    @EnvironmentObject var ads: AdManager
     @State private var selected: Package?
 
     private let features: [(String, String)] = [
@@ -79,9 +78,6 @@ struct PaywallView: View {
             }
             if closable { Button {
                 dismiss()
-                if context == .feature && !purchases.isPremium {
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) { ads.trigger(.paywallClosed) }
-                }
             } label: {
                 Image(systemName: "xmark").font(.headline).padding(10).background(.white.opacity(0.8)).clipShape(Circle())
             }
@@ -97,9 +93,10 @@ struct PaywallView: View {
         } message: { Text(purchases.errorMessage ?? "") }
     }
 
+    /// Apple 3.1.2(c): the billed amount is the clearest element of the purchase button.
     private var selectedCTA: LocalizedStringKey {
-        let p = selected ?? purchases.packages.first
-        return p?.trialText != nil ? "Start my free trial" : "Continue"
+        guard let p = selected ?? purchases.packages.first else { return "Continue" }
+        return LocalizedStringKey(String(format: L("Subscribe for %@ / %@"), p.localizedPriceString, p.periodUnit))
     }
 }
 
@@ -118,7 +115,6 @@ private struct PackageRow: View {
                                 .background(Theme.rose).foregroundStyle(.white).clipShape(Capsule())
                         }
                     }
-                    if let t = package.trialText { Text(t).font(.caption).foregroundStyle(Theme.deepRose) }
                 }
                 Spacer()
                 VStack(alignment: .trailing) {

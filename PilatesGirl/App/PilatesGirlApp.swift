@@ -6,7 +6,6 @@ struct PilatesGirlApp: App {
 
     @StateObject private var store = UserStore.shared
     @StateObject private var purchases = PurchaseManager.shared
-    @StateObject private var ads = AdManager.shared
     @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding = false
     @Environment(\.scenePhase) private var scenePhase
 
@@ -48,9 +47,7 @@ struct PilatesGirlApp: App {
             }
             .environmentObject(store)
             .environmentObject(purchases)
-            .environmentObject(ads)
             .tint(Theme.rose)
-            .onChange(of: scenePhase) { _, phase in if phase == .active { ads.appBecameActive() } }
         }
     }
 }

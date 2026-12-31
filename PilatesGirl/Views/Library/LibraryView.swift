@@ -31,7 +31,6 @@ struct LibraryView: View {
                     if filtered.isEmpty {
                         Text("No sessions match these filters yet.").foregroundStyle(.secondary).frame(maxWidth: .infinity).padding()
                     }
-                    BannerAdView()
                 }
                 .padding()
             }

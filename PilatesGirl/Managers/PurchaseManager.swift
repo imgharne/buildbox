@@ -109,6 +109,14 @@ extension Package {
         default: return storeProduct.localizedTitle
         }
     }
+    var periodUnit: String {
+        switch packageType {
+        case .annual: return L("year")
+        case .monthly: return L("month")
+        case .weekly: return L("week")
+        default: return storeProduct.localizedTitle
+        }
+    }
     var trialText: String? {
         guard let intro = storeProduct.introductoryDiscount, intro.paymentMode == .freeTrial else { return nil }
         let p = intro.subscriptionPeriod

@@ -358,3 +358,9 @@
 "Your first class is only 8 minutes. The coach shows every move 🌸" = "حصتك الأولى 8 دقائق فقط. المدربة تعرض كل حركة 🌸";
 "Day 2 is ready: a new session, a little stronger than yesterday 💪" = "اليوم 2 جاهز: جلسة جديدة أقوى قليلًا من الأمس 💪";
 "Day 3: feel the difference in your core. Your session is waiting 🌷" = "اليوم 3: اشعري بالفرق في عضلات الجذع. جلستك بانتظارك 🌷";
+
+/* v1.3 no trial */
+"Subscribe for %@ / %@" = "اشتركي مقابل %@ / %@";
+"No equipment needed · cancel anytime" = "بدون أدوات · إلغاء في أي وقت";
+"Your subscription has ended" = "انتهى اشتراكك";
+"See plans" = "عرض الخطط";
