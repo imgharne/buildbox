@@ -50,7 +50,7 @@ enum MotionLibrary {
         switch id {
         case "hundred":
             s.torso = 285; s.head = 15; s.leg = (50, 50); s.leg2 = (50, 50)
-            var b = s; s.arm = (95, 95); s.arm2 = (95, 95); b.arm = (115, 115); b.arm2 = (115, 115)
+            var b = s; s.arm = (78, 78); s.arm2 = (82, 82); b.arm = (98, 98); b.arm2 = (102, 102)
             return Motion(a: s, b: b, period: 1.2)
         case "rollup", "wallrollup":
             if id == "wallrollup" {
@@ -85,7 +85,7 @@ enum MotionLibrary {
             switch id {
             case "pushup": b.torso = 82; b.hip.y = 0.7; b.arm = (215, 150); b.arm2 = (215, 150); b.leg = (262, 262); b.leg2 = (262, 262)
             case "sideplank": b.hip.y = 0.74; b.torso = 88
-            case "wallplank": b.leg = (230, 230); b.leg2 = (240, 240); b.torso = 70
+            case "wallplank": b.leg = (284, 284); b.leg2 = (280, 280); b.torso = 74; b.hip.y = 0.6
             default: b.hip.y = 0.62; b.torso = 72; b.leg = (254, 254); b.leg2 = (254, 254)
             }
             return Motion(a: a, b: b, period: 3.5, prop: id == "wallplank" ? .wall : .none)
@@ -102,8 +102,8 @@ enum MotionLibrary {
             let a = Pose(hip: hip, torso: 100, head: -20, arm: (180, 180), arm2: (180, 180), leg: (180, 270), leg2: (180, 270))
             var b = a; b.torso = 80; b.head = 35
             if id == "childpose" {
-                var c = a; c.hip = CGPoint(x: 0.34, y: 0.72); c.torso = 115; c.head = 10; c.leg = (110, 270); c.leg2 = (110, 270); c.arm = (100, 100); c.arm2 = (100, 100)
-                var d = c; d.torso = 108
+                var c = a; c.hip = CGPoint(x: 0.3, y: 0.77); c.torso = 100; c.head = 10; c.leg = (120, 270); c.leg2 = (120, 270); c.arm = (93, 93); c.arm2 = (95, 95)
+                var d = c; d.torso = 105; d.hip.y = 0.775
                 return Motion(a: c, b: d, period: 5)
             }
             return Motion(a: a, b: b, period: 4.5)
@@ -134,7 +134,7 @@ enum MotionLibrary {
                 a.hip.x = 0.45; a.arm = (75, 160); a.arm2 = (80, 160); b = a; b.hip.y = 0.43
                 return Motion(a: a, b: b, period: 2, prop: .wall)
             case "wallangels":
-                a.hip.x = 0.4; a.arm = (180, 180); a.arm2 = (180, 180); b = a; b.arm = (0, 0); b.arm2 = (0, 0)
+                a.hip.x = 0.3; a.arm = (90, 0); a.arm2 = (95, 5); b = a; b.arm = (25, 10); b.arm2 = (30, 15)
                 return Motion(a: a, b: b, period: 3.5, prop: .wall)
             default: return Motion(a: a, b: b, period: 2.2)
             }
@@ -145,7 +145,8 @@ enum MotionLibrary {
             if id == "saw" { a.arm = (90, 90); a.arm2 = (270, 270) }
             var b = a; b.torso = id == "butterfly" ? 30 : 60; b.head = 15
             if id == "saw" { b.arm = (120, 110); b.arm2 = (300, 300) }
-            if id == "halfsplit" { a.leg2 = (180, 270); a.hip.y = 0.7; b = a; b.torso = 55; b.arm = (150, 160); b.arm2 = (150, 160) }
+            if id == "halfsplit" { a.hip.y = 0.68; a.torso = 8; a.leg = (115, 115); a.leg2 = (180, 270); a.arm = (180, 180); a.arm2 = (180, 180)
+                b = a; b.torso = 60; b.arm = (140, 150); b.arm2 = (145, 155) }
             return Motion(a: a, b: b, period: 5)
         case "lunge", "pigeon", "frog", "splithold":
             var a = Pose(hip: CGPoint(x: 0.47, y: 0.62), torso: 0, arm: (180, 180), arm2: (180, 180), leg: (95, 180), leg2: (230, 265))
@@ -160,6 +161,10 @@ enum MotionLibrary {
             default: b.hip = CGPoint(x: 0.52, y: 0.68); b.leg = (110, 180); b.arm = (0, 0); b.arm2 = (0, 0)
             }
             return Motion(a: a, b: b, period: 5)
+        case "walllegs":
+            let a = Pose(hip: CGPoint(x: 0.17, y: floorY - 0.035), torso: 90, arm: (120, 120), arm2: (120, 120), leg: (3, 3), leg2: (3, 3))
+            var b = a; b.leg = (25, 25); b.leg2 = (345, 345)
+            return Motion(a: a, b: b, period: 5, prop: .wall)
         case "chairtuck", "chairleg":
             var a = Pose(hip: CGPoint(x: 0.42, y: 0.55), torso: 345, arm: (190, 190), arm2: (190, 190), leg: (90, 180), leg2: (90, 180))
             var b = a
